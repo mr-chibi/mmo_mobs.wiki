@@ -14,7 +14,7 @@ _The following commands, below are examples of **[Enabling / Disabling]** Permis
 <th>Commands</th><th>Descriptions</th></tr>
 
 <tr align="left">
-<th>/trigger mmo_mob_health set [value]</th><td><td>Sets Mob Health.</td></tr>
+<th>/trigger mmo_mob_health set [value]</th><td>Sets Mob Health.</td></tr>
 
 <tr align="left">
 <th>/trigger mmo_mob_attack set [value]</th><td>Sets Mobs Attack Damage.</td></td></tr>
