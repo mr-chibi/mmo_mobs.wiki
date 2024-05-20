@@ -17,11 +17,15 @@ _The following commands, below are examples of **[Enabling / Disabling]** Permis
 
 **/trigger mmo_mob_remove** - Whilist holding <b>"Helmet", "Chestplate", "Leggings", or "Boots"</b> in your <b>mainhand</b> it will equip it to the mobs armor slot, but <b>if you're holding nothing</b> and do the command it <b>will empty out the handslots on the mob</b>.
 
+***
 
 ### MMO Mob Attribute Commands:
 <table width="100%" cellpadding="2" border="1">
 <tr align="left">
 <th>Commands</th><th>Descriptions</th></tr>
+
+<tr align="left">
+<th>/trigger mmo_mob_stats</th><td>Displays a list of mobs data.</td></tr>
 
 <tr align="left">
 <th>/trigger mmo_mob_scale set [value]</th><td>Sets Mob Scale.</td></tr>
