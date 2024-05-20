@@ -46,6 +46,9 @@ _The following commands, below are examples of **[Enabling / Disabling]** Permis
 ### MMO Mob Armor/Tool Types
 <table width="100%" cellpadding="2" border="1">
 <tr align="left">
+<th>Commands</th><th>Descriptions</th></tr>
+
+<tr align="left">
 <th>/trigger mmo_mob_armor</th><td>Whilist holding <b>"Helmet", "Chestplate", "Leggings", or "Boots"</b> in your <b>mainhand</b> it will equip it to the mobs armor slot.</td></tr>
 
 <tr align="left">
@@ -57,6 +60,9 @@ _The following commands, below are examples of **[Enabling / Disabling]** Permis
 
 ### MMO Mob Armor/Tool Drops
 <table width="100%" cellpadding="2" border="1">
+<tr align="left">
+<th>Commands</th><th>Descriptions</th></tr>
+
 <tr align="left">
 <th>/trigger mmo_mob_armordrop set [value]</th><td>Whilist holding <b>"Helmet", "Chestplate", "Leggings", or "Boots"</b> in your <b>mainhand</b> it will set drop chance for that specific armor piece.</td></tr>
 
