@@ -8,6 +8,8 @@ _The following commands, below are examples of **[Enabling / Disabling]** Permis
 ### MMO Mob Gamerules:
 **/trigger mmo_mob_gamerule** - Toggles [on/off] Custom Mobs. Having it disabled uses servers customs mobs/vanilla and enabled uses packs.
 
+***
+
 ### MMO Mob Create/Insert/Edit/Remove:
 **/trigger mmo_create_mob** - Hold a spawn egg in your **main hand** and toggle command. Visit this [[page](https://github.com/mr-chibi/mmo_mobs/wiki/Custom-Mob-Types)] to see which spawn eggs are **required**!
 
