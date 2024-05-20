@@ -14,5 +14,3 @@
 * minecraft:piglin_spawn_egg
 * minecraft:piglin_brute_spawn_egg
 * minecraft:zombified_piglin_spawn_egg
-
-### Creating your first mob!
