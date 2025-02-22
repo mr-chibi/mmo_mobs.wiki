@@ -6,6 +6,7 @@ Grants Users Access to MMO Mob Creation Commands:
 * Example, **/team leave Mr_Chibi[team=mmo_admin]**
 
 > ### Mr_Chibi'sMMO Mobs [Commands] Create / Saving:
+If you need see list of mobs that have custom spawning click [[Here]](https://github.com/mr-chibi/mmo_mobs/wiki/Custom-Mob-Types#required-spawn-egg-types-for-creating-mobs)!
 - **/trigger mmo_create_mob** - Creates a custom mob with NoAI for player to edit depending on the spawn egg. NOT all spawn eggs apply.
 - **/trigger mmo_save_mob** - Saves the mob into a custom spawn egg for player to respawn to edit for later.
 
