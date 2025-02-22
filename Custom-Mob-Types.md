@@ -1,4 +1,5 @@
-### Required, Spawn Egg types for creating mobs:
+> # Required, Spawn Egg types for creating mobs:
+_Hold the spawn egg in your main hand then **/trigger mmo_create_mob**_
 * minecraft:skeleton_spawn_egg
 * minecraft:stray_spawn_egg
 * minecraft:zombie_spawn_egg
