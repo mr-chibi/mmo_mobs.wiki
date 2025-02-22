@@ -10,7 +10,7 @@ Grants Users Access to MMO Mob Creation Commands:
 - **/trigger mmo_save_mob** - Saves the mob into a custom spawn egg for player to respawn to edit for later.
 
 > ### Mr_Chibi'sMMO Mobs [Commands] Attributes (Hands, Attack, Armor, Health, & Scale):
-Commands for updatu
+_Commands for updating mobs statistics:_
 - **/trigger mmo_mob_weapon** - When holding a [Block/Item/Tool] in your mainhand/offhand it will update custom mobs hands to what player is holding.
 - **/trigger mmo_mob_atk** - Changes Mobs Attack Damage.
 - **/trigger mmo_mob_armor** -  When holding a [Armor] such as (Boots, Leggings, Chestplate, Helmet, Skulls or Heads)
