@@ -9,6 +9,7 @@ Grants Users Access to MMO Mob Creation Commands:
 If you need see list of mobs that have custom spawning click [[Here]](https://github.com/mr-chibi/mmo_mobs/wiki/Custom-Mob-Types#required-spawn-egg-types-for-creating-mobs)!
 - **/trigger mmo_create_mob** - Creates a custom mob with NoAI for player to edit depending on the spawn egg. NOT all spawn eggs apply.
 - **/trigger mmo_save_mob** - Saves the mob into a custom spawn egg for player to respawn to edit for later.
+- **/trigger mmo_mob_insert** - Using the **[save]** command first then, **[insert] command next** will add the custom mob into games natural spawning system as an [RNG] chance to spawn in upon getting near mobs.
 
 > ### Mr_Chibi'sMMO Mobs [Commands] Attributes (Hands, Attack, Armor, Health, & Scale):
 _Commands for updating mobs statistics:_
