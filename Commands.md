@@ -15,7 +15,7 @@ If you need see list of mobs that have custom spawning click [[Here]](https://gi
 _Commands for updating mobs statistics:_
 - **/trigger mmo_mob_weapon** - When holding a [Block/Item/Tool] in your mainhand/offhand it will update custom mobs hands to what player is holding.
 - **/trigger mmo_mob_atk** - Changes Mobs Attack Damage.
-- **/trigger mmo_mob_armor** -  When holding a [Armor] such as (Boots, Leggings, Chestplate, Helmet, Skulls or Heads)
+- **/trigger mmo_mob_armor** -  When holding a [Armor] such as (Boots, Leggings, Chestplate, Helmet, Skulls or Heads) or Nothing in your mainhand to update armor base.
 - **/trigger mmo_mob_health** - Changes Mobs Max Health.
 - **/trigger mmo_mob_scale** - Changes Mobs Scaling Size.
 
