@@ -20,6 +20,7 @@ _Commands for updating mobs statistics:_
 - **/trigger mmo_mob_scale** - Changes Mobs Scaling Size.
 
 > ### Mr_Chibi'sMMO Mobs [Commands] Loot Table Chances:
+*Drop Chances scale from 0.00 - 1.00. Hold Armor Piece to update mob drop % with command & hand/off hand items you don't need to hold items.*
 - **/trigger mmo_mob_mainhand_drop** - Changes the drop % of the main hand [Item] Mob is holding.
 - **/trigger mmo_mob_offhand_drop** - Changes the drop % of the off hand [Item] Mob is holding.
 - **/trigger mmo_mob_armor_drop** - Changes the drop % of the Armor [Item] Mob is wearing.
