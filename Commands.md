@@ -11,7 +11,7 @@ If you need see list of mobs that have custom spawning click [[Here]](https://gi
 - **/trigger mmo_save_mob** - Saves the mob into a custom spawn egg for player to respawn to edit for later.
 - **/trigger mmo_insert_mob** - Using the **[save]** command first then, **[insert] command next** will add the custom mob into games natural spawning system as an [RNG] chance to spawn in upon getting near mobs.
 
-> ### Mr_Chibi'sMMO Mobs Editing Mob types by toggling pages or selecting:
+> ### Mr_Chibi'sMMO Mobs [Getting Data] & [Deleting]
 - **/trigger mmo_get_mob** - Selects [page] to get mobs info. (Attack, Defense, HP, Drop %, or to **[Delete]** out the database).
 - **/trigger mmo_next_mob** - Toggles to the next page of mob info.
 - **/trigger mmo_prev_mob** - Toggles to the previous page of mob info.
