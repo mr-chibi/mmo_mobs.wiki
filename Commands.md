@@ -13,8 +13,6 @@ If you need see list of mobs that have custom spawning click [[Here]](https://gi
 
 > ### Mr_Chibi'sMMO Mobs [Getting Data] & [Deleting]
 - **/trigger mmo_get_mob** - Selects [page] to get mobs info. (Attack, Defense, HP, Drop %, or to **[Delete]** out the database).
-- **/trigger mmo_next_mob** - Toggles to the next page of mob info.
-- **/trigger mmo_prev_mob** - Toggles to the previous page of mob info.
 
 > ### Mr_Chibi'sMMO Mobs [Commands] Attributes (Hands, Attack, Armor, Health, & Scale):
 _Commands for updating mobs statistics:_
