@@ -1,5 +1,12 @@
 > # Required, Spawn Egg types for creating mobs:
 _Hold the spawn egg in your main hand then **/trigger mmo_create_mob**_
+
+## Passive:
+* minecraft:chicken_spawn_egg
+* minecraft:parrot_spawn_egg
+* minecraft:bee_spawn_egg
+
+### Hostiles:
 * minecraft:skeleton_spawn_egg
 * minecraft:stray_spawn_egg
 * minecraft:zombie_spawn_egg
